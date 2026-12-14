@@ -70,8 +70,10 @@ Requires:	%{libname} = %{EVRD}
 Calendar support with multiple time and date-related controls.
 
 Kit for developing MAUI Apps.
-MauiKit is a set of utilities and "templated" controls based on Kirigami and QCC2 that follow the ongoing work on the Maui HIG.
-It let you quickly create a Maui application and access utilities and widgets shared among the other Maui apps.
+MauiKit is a set of utilities and "templated" controls based on Kirigami
+and QCC2 that follow the ongoing work on the Maui HIG.
+It let you quickly create a Maui application and access utilities
+and widgets shared among the other Maui apps.
 
 
 %package -n %{libname}
@@ -83,8 +85,10 @@ Requires:	%{name} = %{EVRD}
 Calendar support with multiple time and date-related controls.
 
 Kit for developing MAUI Apps.
-MauiKit is a set of utilities and "templated" controls based on Kirigami and QCC2 that follow the ongoing work on the Maui HIG.
-It let you quickly create a Maui application and access utilities and widgets shared among the other Maui apps.
+MauiKit is a set of utilities and "templated" controls based on Kirigami
+and QCC2 that follow the ongoing work on the Maui HIG.
+It let you quickly create a Maui application and access utilities
+and widgets shared among the other Maui apps.
 
 %files -n %{libname}
 %{_libdir}/libMauiKitCalendar4.so*
@@ -99,8 +103,10 @@ Requires:	%{name} = %{EVRD}
 Calendar support with multiple time and date-related controls.
 
 Kit for developing MAUI Apps.
-MauiKit is a set of utilities and "templated" controls based on Kirigami and QCC2 that follow the ongoing work on the Maui HIG.
-It let you quickly create a Maui application and access utilities and widgets shared among the other Maui apps.
+MauiKit is a set of utilities and "templated" controls based on Kirigami
+and QCC2 that follow the ongoing work on the Maui HIG.
+It let you quickly create a Maui application and access utilities
+and widgets shared among the other Maui apps.
 
 %files -n %{devname}
 %{_includedir}/MauiKit4/Calendar
