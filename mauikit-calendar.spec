@@ -114,7 +114,7 @@ and widgets shared among the other Maui apps.
 
 %prep
 %autosetup -p1 -n %{name}-%{?snapshot:master}%{!?snapshot:v%{version}}
-%cmake_kde5
+%cmake -G Ninja
 
 %build
 %ninja_build -C build
